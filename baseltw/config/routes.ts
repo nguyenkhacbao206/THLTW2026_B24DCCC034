@@ -45,24 +45,58 @@
 
 	// THUC HANH 02
 	{
-		path: '/th02',
-		name: 'Practice02',
-		icon: 'SolutionOutlined',
-		routes: [
-			{
-				path: '/th02/bt1',
-				name: 'GameRPS',
-				component: './th02-bt1',
-			},
-			{
-				path: '/th02/bt2',
-				name: 'QuestionBank',
-				component: './th02-bt2',
-			},
-		],
+	        path: '/th02',
+	        name: 'Practice02',
+	        icon: 'SolutionOutlined',
+	        routes: [
+	                {
+	                        path: '/th02/bt1',
+	                        name: 'GameRPS',
+	                        component: './th02-bt1',
+	                },
+	                {
+	                        path: '/th02/bt2',
+	                        name: 'QuestionBank',
+	                        component: './th02-bt2',
+	                },
+	        ],
 	},
 
+	// DAT LICH HEN
+	{
+	        path: '/lich-hen',
+	        name: 'BTTH03-Đặt Lịch Hẹn',
+	        icon: 'CalendarOutlined',
+	        routes: [
+	                {
+	                        path: '/lich-hen/nhan-vien',
+	                        name: 'Nhân Viên',
+	                        component: './th03/NhanVien',
+	                },
+	                {
+	                        path: '/lich-hen/dich-vu',
+	                        name: 'Dịch Vụ',
+	                        component: './th03/DichVu',
+	                },
+	                {
+	                        path: '/lich-hen/dat-lich',
+	                        name: 'Đặt Lịch',
+	                        component: './th03/DatLich',
+	                },
+	                {
+	                        path: '/lich-hen/danh-gia',
+	                        name: 'Đánh Giá',
+	                        component: './th03/DanhGia',
+	                },
+	                {
+	                        path: '/lich-hen/thong-ke',
+	                        name: 'Thống Kê',
+	                        component: './th03/ThongKe',
+	                },
+	        ],
+	},
 	// DANH MUC HE THONG
+
 	// {
 	// 	name: 'DanhMuc',
 	// 	path: '/danh-muc',
