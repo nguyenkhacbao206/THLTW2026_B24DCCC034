@@ -62,6 +62,14 @@
 	        ],
 	},
 
+	// THUC HANH 04 - QUẢN LÝ VĂN BẰNG
+	{
+	        path: '/th04',
+	        name: 'BTTH04-Quản Lý Văn Bằng',
+	        icon: 'FileProtectOutlined',
+	        component: './th04',
+	},
+
 	// DAT LICH HEN
 	{
 	        path: '/lich-hen',
