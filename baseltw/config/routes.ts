@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -68,6 +68,14 @@
 	        name: 'BTTH04-Quản Lý Văn Bằng',
 	        icon: 'FileProtectOutlined',
 	        component: './th04',
+	},
+
+	// THUC HANH 05 - QUẢN LÝ CÂU LẠC BỘ
+	{
+	        path: '/th05',
+	        name: 'BTTH05-Quản Lý Câu Lạc Bộ',
+	        icon: 'TrophyOutlined',
+	        component: './th05',
 	},
 
 	// DAT LICH HEN
