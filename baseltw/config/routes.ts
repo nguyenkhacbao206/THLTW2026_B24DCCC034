@@ -78,6 +78,14 @@ export default [
 	        component: './th05',
 	},
 
+	// THUC HANH 06 - LẬP KẾ HOẠCH DU LỊCH
+	{
+	        path: '/th06',
+	        name: 'BTTH06-Kế Hoạch Du Lịch',
+	        icon: 'RocketOutlined',
+	        component: './th06',
+	},
+
 	// DAT LICH HEN
 	{
 	        path: '/lich-hen',
