@@ -45,79 +45,87 @@ export default [
 
 	// THUC HANH 02
 	{
-	        path: '/th02',
-	        name: 'Practice02',
-	        icon: 'SolutionOutlined',
-	        routes: [
-	                {
-	                        path: '/th02/bt1',
-	                        name: 'GameRPS',
-	                        component: './th02-bt1',
-	                },
-	                {
-	                        path: '/th02/bt2',
-	                        name: 'QuestionBank',
-	                        component: './th02-bt2',
-	                },
-	        ],
+		path: '/th02',
+		name: 'Practice02',
+		icon: 'SolutionOutlined',
+		routes: [
+			{
+				path: '/th02/bt1',
+				name: 'GameRPS',
+				component: './th02-bt1',
+			},
+			{
+				path: '/th02/bt2',
+				name: 'QuestionBank',
+				component: './th02-bt2',
+			},
+		],
 	},
 
 	// THUC HANH 04 - QUẢN LÝ VĂN BẰNG
 	{
-	        path: '/th04',
-	        name: 'BTTH04-Quản Lý Văn Bằng',
-	        icon: 'FileProtectOutlined',
-	        component: './th04',
+		path: '/th04',
+		name: 'BTTH04-Quản Lý Văn Bằng',
+		icon: 'FileProtectOutlined',
+		component: './th04',
 	},
 
 	// THUC HANH 05 - QUẢN LÝ CÂU LẠC BỘ
 	{
-	        path: '/th05',
-	        name: 'BTTH05-Quản Lý Câu Lạc Bộ',
-	        icon: 'TrophyOutlined',
-	        component: './th05',
+		path: '/th05',
+		name: 'BTTH05-Quản Lý Câu Lạc Bộ',
+		icon: 'TrophyOutlined',
+		component: './th05',
 	},
 
 	// THUC HANH 06 - LẬP KẾ HOẠCH DU LỊCH
 	{
-	        path: '/th06',
-	        name: 'BTTH06-Kế Hoạch Du Lịch',
-	        icon: 'RocketOutlined',
-	        component: './th06',
+		path: '/th06',
+		name: 'BTTH06-Kế Hoạch Du Lịch',
+		icon: 'RocketOutlined',
+		component: './th06',
+	},
+
+	// KIỂM TRA GIỮA KỲ
+	{
+		path: '/ktgt',
+		name: 'Quản Lý Khóa Học (KTGT)',
+		icon: 'BookOutlined',
+		component: './KTGT',
 	},
 
 	// DAT LICH HEN
 	{
-	        path: '/lich-hen',
-	        name: 'BTTH03-Đặt Lịch Hẹn',
-	        icon: 'CalendarOutlined',
-	        routes: [
-	                {
-	                        path: '/lich-hen/nhan-vien',
-	                        name: 'Nhân Viên',
-	                        component: './th03/NhanVien',
-	                },
-	                {
-	                        path: '/lich-hen/dich-vu',
-	                        name: 'Dịch Vụ',
-	                        component: './th03/DichVu',
-	                },
-	                {
-	                        path: '/lich-hen/dat-lich',
-	                        name: 'Đặt Lịch',
-	                        component: './th03/DatLich',
-	                },
-	                {
-	                        path: '/lich-hen/danh-gia',
-	                        name: 'Đánh Giá',
-	                        component: './th03/DanhGia',
-	                },
-	                {
-	                        path: '/lich-hen/thong-ke',
-	                        name: 'Thống Kê',
-	                        component: './th03/ThongKe',
-	                },
-	        ],
+		path: '/lich-hen',
+		name: 'BTTH03-Đặt Lịch Hẹn',
+		icon: 'CalendarOutlined',
+		routes: [
+			{
+				path: '/lich-hen/nhan-vien',
+				name: 'Nhân Viên',
+				component: './th03/NhanVien',
+			},
+			{
+				path: '/lich-hen/dich-vu',
+				name: 'Dịch Vụ',
+				component: './th03/DichVu',
+			},
+			{
+				path: '/lich-hen/dat-lich',
+				name: 'Đặt Lịch',
+				component: './th03/DatLich',
+			},
+			{
+				path: '/lich-hen/danh-gia',
+				name: 'Đánh Giá',
+				component: './th03/DanhGia',
+			},
+			{
+				path: '/lich-hen/thong-ke',
+				name: 'Thống Kê',
+				component: './th03/ThongKe',
+			},
+		],
 	},
 	// DANH MUC HE THONG
 
