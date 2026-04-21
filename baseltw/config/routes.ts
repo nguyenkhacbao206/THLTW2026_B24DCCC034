@@ -86,6 +86,14 @@ export default [
 		component: './th06',
 	},
 
+	// THUC HANH 07 - BLOG CÁ NHÂN
+	{
+		path: '/th07',
+		name: 'BTTH07-Blog Cá Nhân',
+		icon: 'SolutionOutlined',
+		component: './th07',
+	},
+
 	// KIỂM TRA GIỮA KỲ
 	{
 		path: '/ktgt',
