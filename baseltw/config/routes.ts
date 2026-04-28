@@ -102,6 +102,14 @@ export default [
 		component: './KTGT',
 	},
 
+	// THUC HANH 08 - FITNESS APP
+	{
+		path: '/th08',
+		name: 'BTTH08-Theo Dõi Sức Khỏe',
+		icon: 'HeartOutlined',
+		component: './th08',
+	},
+
 	// DAT LICH HEN
 	{
 		path: '/lich-hen',
