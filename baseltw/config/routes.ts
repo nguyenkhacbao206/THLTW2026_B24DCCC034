@@ -110,6 +110,14 @@ export default [
 		component: './th08',
 	},
 
+	// THUC HANH 09 - KANBAN BOARD
+	{
+		path: '/th09',
+		name: 'BTTH09-Quản Lý Công Việc',
+		icon: 'ProjectOutlined',
+		component: './th09',
+	},
+
 	// DAT LICH HEN
 	{
 		path: '/lich-hen',
